@@ -7,7 +7,7 @@ This repository contains my Java programming practice as I learn Java fundamenta
 - **Compound Interest Calculator** – Calculates compound interest.
 - **Hypotenuse Calculator** – Calculates the hypotenuse of a right-angled triangle.
 - **Mad Libs** – A simple word-based game.
-- **Main, Main2, Main3** – Java practice programs.
+- **Main, Main2, Main3,main4,main5 ** – Java practice programs.
 
 ## Technologies Used
 - Java
